@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TWEVIX™ | Decision-Intelligence OS, HealthTech, Talent & Media</title>
+  <meta name="description" content="TWEVIX™ is a UK and East Africa decision-intelligence, applied AI, and verified tech talent ecosystem powering Twevix Care™, Twevix Enterprise™, Twevix Pulse™, Twevix Media™, and TechYatch Lab™." />
+  <link rel="canonical" href="https://twevix.com" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+
+  <!-- Open Graph / LinkedIn / Facebook / WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TWEVIX™" />
+  <meta property="og:url" content="https://twevix.com" />
+  <meta property="og:title" content="TWEVIX™ | Unified Decision-Intelligence, HealthTech & Verified AI Ecosystem" />
+  <meta property="og:description" content="Explore the TWEVIX™ product suite: predictive clinical telemetry, SME diagnostic OS, SHA-256 verified talent, applied AI training, and publishing." />
+  <meta property="og:image" content="https://twevix.com" />
+  <meta property="og:image:secure_url" content="https://twevix.com" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Large Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TWEVIX™ | Unified Decision-Intelligence, HealthTech & Verified AI Ecosystem" />
+  <meta name="twitter:description" content="Explore the TWEVIX™ product suite: predictive clinical telemetry, SME diagnostic OS, SHA-256 verified talent, applied AI training, and publishing." />
+  <meta name="twitter:image" content="https://twevix.com" />
+
+  <!-- Schema.org Organization Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "TWEVIX",
+    "legalName": "TWEVIX Z LTD",
+    "alternateName": ["TWEVIX™", "Twevix Z"],
+    "url": "https://twevix.com",
+    "logo": "https://twevix.com",
+    "founder": {
+      "@type": "Person",
+      "name": "Willa Abraham",
+      "jobTitle": "Founder & Principal Architect"
+    },
+    "sameAs": [
+      "https://twevix.com",
+      "https://twevix.com",
+      "https://twevix.com",
+      "https://twevix.com",
+      "https://techyatchlab.com"
+    ],
+    "description": "TWEVIX™ builds predictive decision-intelligence platforms, clinical time-series telemetry, SHA-256 verified talent infrastructure, and applied data analytics education across the United Kingdom and East Africa."
+  }
+  </script>
+
+  <style>
+    :root {
+      /* Unified Multi-Domain Palette */
+      --navy: #0B192C;
+      --navy-deep: #07101D;
+      --navy-card: #11223A;
+      --cyan: #38BDF8;        /* Core & Enterprise Electric Cyan */
+      --cyan-dark: #0EA5E9;
+      --teal: #0F766E;        /* TechYatch Lab & Core Teal */
+      --emerald: #10B981;     /* Twevix Care Clinical Emerald */
+      --amber: #F59E0B;       /* Enterprise & Action Amber */
+      --indigo: #6366F1;      /* Twevix Pulse Telemetry Indigo */
+      --steel: #5E889E;       /* Twevix Media Publishing Steel */
+      --slate-bg: #F8FAFC;
+      --text-dark: #0F172A;
+      --text-muted: #475569;
+      --border-light: #E2E8F0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-dark);
+      background: #ffffff;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* Multi-Spectrum Top Accent Bar */
+    .spectrum-bar {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--emerald) 0%, var(--cyan) 25%, var(--amber) 50%, var(--indigo) 75%, var(--steel) 100%);
+    }
+
+    /* Sticky Corporate Header */
+    header {
+      background: rgba(11, 25, 44, 0.98);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 84px;
+    }
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand-emblem {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--cyan);
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.45);
+      flex-shrink: 0;
+    }
+    .brand-text-group { display: flex; flex-direction: column; line-height: 1.1; }
+    .brand-main-title {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: 0.8px;
+      color: #ffffff;
+      text-transform: uppercase;
+    }
+    .brand-main-title span { color: var(--cyan); }
+    .brand-tagline {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      color: #94A3B8;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #CBD5E1;
+    }
+    .nav-links a:hover { color: var(--cyan); }
+    .nav-cta {
+      background: linear-gradient(135deg, var(--cyan-dark) 0%, var(--teal) 100%);
+      color: #ffffff !important;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: 1px solid var(--cyan);
+      font-weight: 700;
+    }
+
+    /* Hero Section with Architectural Mesh */
+    .hero {
+      background:
+        radial-gradient(circle at 82% 18%, rgba(56, 189, 248, 0.16), transparent 40%),
+        radial-gradient(circle at 15% 85%, rgba(16, 185, 129, 0.12), transparent 40%),
+        radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.08), transparent 55%),
+        var(--navy);
+      color: #ffffff;
+      padding: 84px 0 92px;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--cyan);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: 46px;
+      font-weight: 900;
+      line-height: 1.14;
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #38BDF8 0%, #10B981 55%, #F59E0B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      font-size: 17px;
+      color: #CBD5E1;
+      max-width: 620px;
+      margin-bottom: 32px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--cyan-dark) 0%, var(--teal) 100%);
+      color: #ffffff;
+      border: 1px solid var(--cyan);
+      box-shadow: 0 8px 24px rgba(56, 189, 248, 0.25);
+    }
+    .btn-amber {
+      background: var(--amber);
+      color: #0B192C;
+      font-weight: 800;
+    }
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.05);
+      color: #ffffff;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+    }
+
+    /* Color-Coded Quick App Launcher */
+    .launcher-box {
+      background: rgba(17, 34, 58, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.4);
+    }
+    .launcher-header {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--cyan);
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .launcher-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .launcher-item {
+      background: rgba(11, 25, 44, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-left: 4px solid var(--cyan);
+      border-radius: 12px;
+      padding: 14px;
+      transition: transform 0.15s ease, box-shadow 0.2s ease;
+    }
+    .launcher-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+    .launcher-item.care { border-left-color: var(--emerald); }
+    .launcher-item.ent { border-left-color: var(--amber); }
+    .launcher-item.pulse { border-left-color: var(--indigo); }
+    .launcher-item.lab { border-left-color: var(--cyan); }
+    .launcher-item.media { border-left-color: var(--steel); grid-column: span 2; }
+    .launcher-item strong {
+      display: block;
+      font-size: 14px;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+    .launcher-item span {
+      font-size: 11.5px;
+      color: #94A3B8;
+      display: block;
+    }
+
+    /* Sections */
+    .section { padding: 84px 0; }
+    .section-alt {
+      background: var(--slate-bg);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .section-dark {
+      background: var(--navy);
+      color: #ffffff;
+      border-top: 1px solid rgba(56, 189, 248, 0.2);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+    }
+    .section-head {
+      text-align: center;
+      max-width: 740px;
+      margin: 0 auto 52px;
+    }
+    .section-head h2 {
+      font-size: 34px;
+      font-weight: 900;
+      margin-bottom: 12px;
+    }
+    .section-head p {
+      font-size: 16px;
+      color: var(--text-muted);
+    }
+    .section-dark .section-head p { color: #CBD5E1; }
+
+    /* Architectural System Blueprint */
+    .arch-wrapper {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 22px;
+      padding: 36px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+    }
+    .arch-tier-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--cyan);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .arch-tier-label::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: rgba(56, 189, 248, 0.25);
+    }
+    .arch-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .arch-node {
+      background: #0F233C;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+    }
+    .arch-node strong {
+      display: block;
+      font-size: 14px;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+    .arch-node span {
+      font-size: 12px;
+      color: #94A3B8;
+      display: block;
+    }
+    .arch-connector {
+      text-align: center;
+      color: var(--cyan);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin: -10px 0 14px;
+    }
+
+    /* Color-Coded Platform Cards */
+    .platforms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 28px;
+    }
+    .platform-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-top: 5px solid var(--cyan);
+      border-radius: 18px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .platform-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px rgba(11, 25, 44, 0.12);
+    }
+    .platform-card.care { border-top-color: var(--emerald); }
+    .platform-card.ent { border-top-color: var(--amber); }
+    .platform-card.pulse { border-top-color: var(--indigo); }
+    .platform-card.lab { border-top-color: var(--cyan-dark); }
+    .platform-card.media { border-top-color: var(--steel); }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      padding: 5px 11px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+    }
+    .care .card-tag { color: #047857; background: rgba(16, 185, 129, 0.14); }
+    .ent .card-tag { color: #B45309; background: rgba(245, 158, 11, 0.16); }
+    .pulse .card-tag { color: #4338CA; background: rgba(99, 102, 241, 0.14); }
+    .lab .card-tag { color: #0369A1; background: rgba(14, 165, 233, 0.14); }
+    .media .card-tag { color: #334155; background: rgba(94, 136, 158, 0.18); }
+
+    .platform-card h3 {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .platform-card p {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+    .card-features {
+      list-style: none;
+      margin-bottom: 26px;
+      font-size: 13.5px;
+      color: #334155;
+    }
+    .card-features li {
+      padding: 6px 0;
+      border-bottom: 1px dashed #E2E8F0;
+    }
+    .card-features li:last-child { border-bottom: none; }
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      transition: background 0.15s ease;
+    }
+    .care .card-link:hover { background: var(--emerald); }
+    .ent .card-link:hover { background: #D97706; }
+    .pulse .card-link:hover { background: var(--indigo); }
+    .lab .card-link:hover { background: var(--cyan-dark); }
+    .media .card-link:hover { background: var(--steel); }
+
+    /* Research & DOI Band */
+    .governance-box {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 48px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 36px;
+      align-items: center;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    .governance-box h3 {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .governance-box h3 span { color: var(--cyan); }
+    .governance-box p { color: #CBD5E1; font-size: 15px; }
+    .doi-list {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .doi-item {
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+      font-size: 13.5px;
+    }
+    .doi-item:last-child { border-bottom: none; }
+    .doi-item strong { color: var(--cyan); display: block; }
+
+    /* Footer */
+    footer {
+      background: var(--navy-deep);
+      color: #94A3B8;
+      padding: 56px 0 36px;
+      border-top: 1px solid rgba(56, 189, 248, 0.15);
+      font-size: 13.5px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 36px;
+    }
+    .footer-title {
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 14px;
+    }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+    .footer-links a:hover { color: var(--cyan); }
+    .footer-bottom {
+      border-top: 1px solid rgba(148, 163, 184, 0.15);
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 36px; }
+      .nav-links { display: none; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .launcher-item.media { grid-column: span 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="spectrum-bar"></div>
+
+  <header>
+    <div class="container nav-bar">
+      <a href="https://twevix.com" class="brand-lockup">
+        <img src="favicon.png" alt="TWEVIX Logo" class="brand-emblem" />
+        <div class="brand-text-group">
+          <div class="brand-main-title">TWEVIX<span>™</span></div>
+          <div class="brand-tagline">DECISION INTELLIGENCE, HEALTHTECH &amp; AI ECOSYSTEM</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#platforms">Platforms</a>
+        <a href="#architecture">System Architecture</a>
+        <a href="#research">Research &amp; DOIs</a>
+        <a href="https://twevix.com" target="_blank" class="nav-cta">Verify Credentials →</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">United Kingdom &amp; East Africa • TWEVIX™</span>
+        <h1>One Unified Architecture for <span>Decision Intelligence, HealthTech &amp; Verified AI</span></h1>
+        <p>
+          Founded and architected by <strong>Willa Abraham, MSc</strong>, <strong>TWEVIX™</strong> integrates predictive clinical telemetry, no-code SME diagnostic operating systems, SHA-256 verified talent pipelines, and plain-English data science publishing.
+        </p>
+        <div class="hero-actions">
+          <a href="#platforms" class="btn btn-primary">Explore All 5 Live Platforms ↓</a>
+          <a href="#architecture" class="btn btn-outline">View System Architecture</a>
+        </div>
+      </div>
+
+      <div class="launcher-box">
+        <div class="launcher-header">
+          <span>TWEVIX™ Product Suite</span>
+          <span>5 Live Portals</span>
+        </div>
+        <div class="launcher-grid">
+          <a href="https://twevix.com" target="_blank" class="launcher-item care">
+            <strong>🩺 Twevix Care™</strong>
+            <span>Clinical Surge &amp; Cold-Chain AI</span>
+          </a>
+          <a href="https://twevix.com" target="_blank" class="launcher-item ent">
+            <strong>🏢 Twevix Enterprise™</strong>
+            <span>SME Diagnostic OS &amp; Squads</span>
+          </a>
+          <a href="https://twevix.com" target="_blank" class="launcher-item pulse">
+            <strong>⚡ Twevix Pulse™</strong>
+            <span>Impact Telemetry &amp; SHA-256</span>
+          </a>
+          <a href="https://techyatchlab.com" target="_blank" class="launcher-item lab">
+            <strong>🎓 TechYatch Lab™</strong>
+            <span>Data &amp; AI Academy + Hiring</span>
+          </a>
+          <a href="https://twevix.com" target="_blank" class="launcher-item media">
+            <strong>📚 Twevix Media™</strong>
+            <span>Books, Zenodo Technical Reports &amp; AI Explainers</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="platforms" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>The TWEVIX™ Product Ecosystem</h2>
+        <p>Five specialized platforms engineered on unified predictive analytics, multilingual NLP, and cryptographic credential verification.</p>
+      </div>
+
+      <div class="platforms-grid">
+
+        <div class="platform-card care">
+          <div>
+            <span class="card-tag">HealthTech &amp; Clinical Telemetry</span>
+            <h3>Twevix Care™</h3>
+            <p>Predictive clinical time-series forecasting, vaccine cold-chain anomaly detection, and 8-language Polyglot Patient NLP for hospitals and polyclinics.</p>
+            <ul class="card-features">
+              <li>✓ 14-Day OPD Patient Surge Forecasting</li>
+              <li>✓ Real-Time Cold-Chain Excursion Alerts</li>
+              <li>✓ Acuity-Matched Clinical Workforce Staffing</li>
+            </ul>
+          </div>
+          <a href="https://twevix.com" target="_blank" class="card-link">Launch Twevix Care™ →</a>
+        </div>
+
+        <div class="platform-card ent">
+          <div>
+            <span class="card-tag">B2B Decision-Intelligence OS</span>
+            <h3>Twevix Enterprise™</h3>
+            <p>No-code cloud diagnostic engine and UK MSc-supervised analyst squads helping SMEs eliminate margin leaks and forecast inventory cashflow.</p>
+            <ul class="card-features">
+              <li>✓ Automated Margin &amp; Shrinkage Diagnostics</li>
+              <li>✓ Multilingual Customer Sentiment NLP</li>
+              <li>✓ Dedicated Supervised Analyst Pods</li>
+            </ul>
+          </div>
+          <a href="https://twevix.com" target="_blank" class="card-link">Launch Twevix Enterprise™ →</a>
+        </div>
+
+        <div class="platform-card pulse">
+          <div>
+            <span class="card-tag">Telemetry &amp; Cryptographic Trust</span>
+            <h3>Twevix Pulse™</h3>
+            <p>Audited operational ROI telemetry, self-serve analytics SaaS, and zero-trust SHA-256 verification for employer hiring confidence.</p>
+            <ul class="card-features">
+              <li>✓ Instant SHA-256 Credential Verification</li>
+              <li>✓ Audited Cross-Sector ROI Benchmarks</li>
+              <li>✓ Pre-Vetted Data Analyst Deployment</li>
+            </ul>
+          </div>
+          <a href="https://twevix.com" target="_blank" class="card-link">Launch Twevix Pulse™ →</a>
+        </div>
+
+        <div class="platform-card lab">
+          <div>
+            <span class="card-tag">Applied AI Training &amp; Job Board</span>
+            <h3>TechYatch Lab™</h3>
+            <p>12-week applied Data &amp; AI training, zero-setup browser sandboxes, and 3-month supervised internships connecting graduates directly to employers.</p>
+            <ul class="card-features">
+              <li>✓ Python, SQL, Power BI &amp; AI Sandboxes</li>
+              <li>✓ 3-Month Real-World Supervised Internships</li>
+              <li>✓ Direct Employer Talent Discovery Portal</li>
+            </ul>
+          </div>
+          <a href="https://techyatchlab.com" target="_blank" class="card-link">Launch TechYatch Lab™ →</a>
+        </div>
+
+        <div class="platform-card media">
+          <div>
+            <span class="card-tag">Publishing, Research &amp; Explainers</span>
+            <h3>Twevix Media™</h3>
+            <p>Home of the <em>Simplifying Data Analytics to a Toddler</em> book series, peer-archived Zenodo technical reports, and plain-English AI video explainers.</p>
+            <ul class="card-features">
+              <li>✓ Series 1–3 Data Analytics Book Collection</li>
+              <li>✓ Open-Access Zenodo Technical Whitepapers</li>
+              <li>✓ Free SME Data Starter Kits &amp; Syllabi</li>
+            </ul>
+          </div>
+          <a href="https://twevix.com" target="_blank" class="card-link">Launch Twevix Media™ →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="architecture" class="section section-dark">
+    <div class="container">
+      <div class="section-head">
+        <h2>Unified System Architecture Blueprint</h2>
+        <p>How TWEVIX™ connects real-world sector data, proprietary AI/ML intelligence engines, and SHA-256 cryptographic verification across all five portals.</p>
+      </div>
+
+      <div class="arch-wrapper">
+        <div class="arch-tier-label">Layer 1 • Sector Applications &amp; User Portals</div>
+        <div class="arch-row">
+          <div class="arch-node" style="border-top: 3px solid #10B981;">
+            <strong>Twevix Care™</strong>
+            <span>Hospital OPD &amp; Cold-Chain UI</span>
+          </div>
+          <div class="arch-node" style="border-top: 3px solid #F59E0B;">
+            <strong>Twevix Enterprise™</strong>
+            <span>SME Margin &amp; Inventory OS</span>
+          </div>
+          <div class="arch-node" style="border-top: 3px solid #6366F1;">
+            <strong>Twevix Pulse™</strong>
+            <span>ROI Telemetry &amp; Employer Portal</span>
+          </div>
+          <div class="arch-node" style="border-top: 3px solid #0EA5E9;">
+            <strong>TechYatch Lab™</strong>
+            <span>Cloud Sandboxes &amp; Internships</span>
+          </div>
+          <div class="arch-node" style="border-top: 3px solid #5E889E;">
+            <strong>Twevix Media™</strong>
+            <span>Books, DOIs &amp; AI Explainers</span>
+          </div>
+        </div>
+
+        <div class="arch-connector">▲ &nbsp; UNIFIED API &amp; TELEMETRY BUS &nbsp; ▼</div>
+
+        <div class="arch-tier-label">Layer 2 • TWEVIX™ Proprietary Intelligence Engines</div>
+        <div class="arch-row">
+          <div class="arch-node">
+            <strong>Predictive Time-Series Engine</strong>
+            <span>14-Day Surge &amp; Inventory Demand Forecasting</span>
+          </div>
+          <div class="arch-node">
+            <strong>8-Language Polyglot NLP</strong>
+            <span>English, Kinyarwanda, Swahili, French &amp; Regional Sentiment</span>
+          </div>
+          <div class="arch-node">
+            <strong>Cold-Chain &amp; Shrinkage Guard</strong>
+            <span>Real-Time Threshold &amp; Margin Leak Anomaly Detection</span>
+          </div>
+        </div>
+
+        <div class="arch-connector">▲ &nbsp; CRYPTOGRAPHIC GOVERNANCE &amp; VERIFICATION &nbsp; ▼</div>
+
+        <div class="arch-tier-label">Layer 3 • Zero-Trust Verification &amp; Open Research Layer</div>
+        <div class="arch-row" style="margin-bottom: 0;">
+          <div class="arch-node">
+            <strong>SHA-256 Credential Ledger</strong>
+            <span>Tamper-Proof Certificate &amp; Portfolio Hashing</span>
+          </div>
+          <div class="arch-node">
+            <strong>Open-Access Zenodo Archive</strong>
+            <span>Permanent DOI Technical Reports &amp; Reproducible Benchmarks</span>
+          </div>
+          <div class="arch-node">
+            <strong>Cross-Border Cloud Infrastructure</strong>
+            <span>UK &amp; East Africa Low-Latency Deployment</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="section section-alt">
+    <div class="container">
+      <div class="governance-box">
+        <div>
+          <span class="pill" style="margin-bottom: 14px;">Peer-Archived Technical Publications</span>
+          <h3>Engineered on Open, <span>Reproducible Architecture</span></h3>
+          <p style="margin-bottom: 24px;">
+            Every TWEVIX™ platform is backed by open-access technical reports archived with permanent Zenodo DOIs, documenting our clinical time-series models, multilingual NLP pipelines, and SHA-256 credential verification protocols.
+          </p>
+          <a href="https://twevix.com" target="_blank" class="btn btn-primary">View All Zenodo DOIs &amp; BibTeX →</a>
+        </div>
+
+        <div class="doi-list">
+          <div class="doi-item">
+            <strong>TR-TWEVIX-2026-01 • Clinical &amp; Cold-Chain Telemetry</strong>
+            Predictive patient surge modeling &amp; cold-chain anomaly detection architecture.
+          </div>
+          <div class="doi-item">
+            <strong>TR-TWEVIX-2026-02 • Polyglot Patient &amp; SME NLP</strong>
+            8-language sentiment &amp; operational feedback classification across East Africa &amp; UK.
+          </div>
+          <div class="doi-item">
+            <strong>TR-TWEVIX-2026-03 • Zero-Trust SHA-256 Verification</strong>
+            Cryptographic credential hashing &amp; verified talent pipeline governance.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">TWEVIX™ • TWEVIX Z LTD</div>
+          <p style="max-width: 380px; line-height: 1.65;">
+            Parent technology holding &amp; architecture studio founded by <strong>Willa Abraham, MSc</strong> (MSc Data Science for Business, University of Stirling). Registered in Rwanda as <strong>TWEVIX Z LTD</strong> and operating across the United Kingdom and Kigali, Rwanda.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-title">Live Platforms</div>
+          <ul class="footer-links">
+            <li><a href="https://twevix.com" target="_blank">Twevix Care™ (HealthTech)</a></li>
+            <li><a href="https://twevix.com" target="_blank">Twevix Enterprise™ (SME OS)</a></li>
+            <li><a href="https://twevix.com" target="_blank">Twevix Pulse™ (Telemetry &amp; Trust)</a></li>
+            <li><a href="https://techyatchlab.com" target="_blank">TechYatch Lab™ (Academy &amp; Hiring)</a></li>
+            <li><a href="https://twevix.com" target="_blank">Twevix Media™ (Books &amp; Research)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Governance &amp; Discovery</div>
+          <ul class="footer-links">
+            <li><a href="https://twevix.com" target="_blank">XML Sitemap</a></li>
+            <li><a href="https://twevix.com" target="_blank">Robots.txt</a></li>
