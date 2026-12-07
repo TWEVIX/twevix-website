@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verified Reviews &amp; Testimonials | TWEVIX™ &amp; TechYatch Lab™</title>
+  <style>
+    body { margin: 0; background: #090d16; color: #f8fafc; font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 32px 20px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; padding-bottom: 24px; border-bottom: 1px solid #1e293b; flex-wrap: wrap; gap: 12px; }
+    .nav-links a { color: #cbd5e1; text-decoration: none; margin-left: 18px; font-size: 14px; font-weight: 500; }
+    .nav-links a:hover { color: #34d399; }
+    .hero { text-align: center; padding: 48px 0 32px; }
+    .badge { display: inline-block; padding: 4px 12px; background: rgba(16, 185, 129, 0.15); color: #34d399; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: 0.05em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; margin: 24px 0 56px; }
+    .tvx-card { background: #0f172a; border: 1px solid #1e293b; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; }
+    .stars { color: #fbbf24; font-size: 16px; letter-spacing: 2px; margin-bottom: 10px; }
+    .tag { display: inline-block; font-size: 11px; padding: 3px 8px; border-radius: 6px; background: #1e293b; color: #38bdf8; margin-bottom: 12px; }
+    .author { margin-top: 16px; padding-top: 12px; border-top: 1px solid #1e293b; font-size: 13px; color: #94a3b8; }
+    .author strong { color: #f8fafc; display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <strong style="font-size: 18px; color: #ffffff;">TWEVIX™ &amp; TechYatch Lab™</strong>
+      <nav class="nav-links">
+        <a href="https://twevix.com">← Twevix Home</a>
+        <a href="https://techyatchlab.com">← TechYatch Lab</a>
+        <a href="#leave-review" style="color: #34d399;">+ Write a Review</a>
+      </nav>
+    </header>
+
+    <!-- Header -->
+    <section class="hero">
+      <span class="badge">VERIFIED USER, INTERN &amp; READER REVIEWS</span>
+      <h1 style="font-size: 34px; margin: 12px 0 8px;">Trusted Across Healthcare, SMEs &amp; Data Learners</h1>
+      <p style="color: #94a3b8; max-width: 640px; margin: 0 auto 20px;">Real feedback from clinicians, business leaders, supervised interns, and readers of <em>Simplifying Data Analytics to a Toddler</em>.</p>
+      <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+        <a href="https://trustpilot.com" target="_blank" rel="noopener noreferrer" style="padding: 10px 18px; background: #00b67a; color: #fff; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 14px;">★ Review Us on Trustpilot</a>
+        <a href="https://g.page" target="_blank" rel="noopener noreferrer" style="padding: 10px 18px; background: #2563eb; color: #fff; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 14px;">G Review Us on Google</a>
+      </div>
+    </section>
+
+    <!-- APPROVED TESTIMONIALS SHOWCASE (Only reviews you manually approve go here) -->
+    <section>
+      <h2 style="font-size: 20px; margin-bottom: 16px;">Approved Community &amp; Client Reviews</h2>
+      <div class="grid" id="approved-reviews-grid">
+        <!-- Example Approved Card 1 (Replace or duplicate as real reviews arrive in your inbox) -->
+        <article class="tvx-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <span class="tag">Simplifying Data Analytics to a Toddler (Series 1–3)</span>
+            <p style="margin: 0; font-size: 14px; color: #e2e8f0;">"The everyday stories make data pipelines, forecasting, and CFO governance crystal clear—even for non-technical leaders."</p>
+          </div>
+          <div class="author">
+            <strong>Verified Reader</strong>
+            <span>Data &amp; Strategy Cohort</span>
+          </div>
+        </article>
+
+        <!-- Example Approved Card 2 -->
+        <article class="tvx-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <span class="tag">TechYatch Lab™ • 3-Month Supervised Internship</span>
+            <p style="margin: 0; font-size: 14px; color: #e2e8f0;">"Hands-on Python, SQL, and diagnostic projects with weekly MSc supervision and a SHA-256 verified portfolio ID employers trust."</p>
+          </div>
+          <div class="author">
+            <strong>Verified Lab Graduate</strong>
+            <span>Kigali / Hybrid Cohort</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRE-MODERATED SUBMISSION FORM (Sends to willa@techyatchlab.com first) -->
+    <section id="leave-review" style="max-width: 760px; margin: 0 auto 48px; padding: 32px; background: #0f172a; border: 1px solid #1e293b; border-radius: 16px;">
+      <span class="badge">SUBMIT FOR MODERATION</span>
+      <h3 style="margin: 10px 0 4px; font-size: 22px;">Submit Your Experience</h3>
+      <p style="margin: 0 0 18px; font-size: 14px; color: #94a3b8;">Your review is sent to Willa &amp; the TWEVIX™ team first before appearing in the approved showcase above.</p>
+
+      <form id="tvx-feedback-form" style="display: grid; gap: 14px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;">
+          <div>
+            <label style="display: block; font-size: 13px; color: #cbd5e1; margin-bottom: 6px;">Your Name *</label>
+            <input type="text" id="tvx-name" required placeholder="e.g., Dr. Sarah M. / Jean-Paul K." style="width: 100%; box-sizing: border-box; padding: 10px 12px; background: #1e293b; border: 1px solid #334155; border-radius: 8px; color: #fff; font-size: 14px;" />
+          </div>
+          <div>
+            <label style="display: block; font-size: 13px; color: #cbd5e1; margin-bottom: 6px;">Platform, Internship, or Book *</label>
+            <select id="tvx-product" required style="width: 100%; box-sizing: border-box; padding: 10px 12px; background: #1e293b; border: 1px solid #334155; border-radius: 8px; color: #fff; font-size: 14px;">
+              <option value="Twevix Care™">Twevix Care™ (Clinical Surge &amp; Cold-Chain AI)</option>
+              <option value="Twevix Enterprise™">Twevix Enterprise™ (SME Diagnostic OS)</option>
+              <option value="Twevix Pulse™">Twevix Pulse™ (SHA-256 Telemetry &amp; Hiring)</option>
+              <option value="TechYatch Lab™">TechYatch Lab™ (12-Week Training / 3-Mo Internship)</option>
+              <option value="Simplifying Data Analytics to a Toddler (Series 1–3)">Simplifying Data Analytics to a Toddler (Series 1–3)</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;">
+          <div>
+            <label style="display: block; font-size: 13px; color: #cbd5e1; margin-bottom: 6px;">Rating *</label>
+            <select id="tvx-rating" required style="width: 100%; box-sizing: border-box; padding: 10px 12px; background: #1e293b; border: 1px solid #334155; border-radius: 8px; color: #fbbf24; font-size: 14px; font-weight: 600;">
+              <option value="5/5 Stars">★★★★★ (5/5 — Exceptional)</option>
+              <option value="4/5 Stars">★★★★☆ (4/5 — Very Good)</option>
+              <option value="3/5 Stars">★★★☆☆ (3/5 — Good)</option>
+              <option value="2/5 Stars">★★☆☆☆ (2/5 — Needs Improvement)</option>
+              <option value="1/5 Stars">★☆☆☆☆ (1/5 — Poor)</option>
+            </select>
+          </div>
+          <div>
+            <label style="display: block; font-size: 13px; color: #cbd5e1; margin-bottom: 6px;">Your Email (Private — Follow-Up Only) *</label>
+            <input type="email" id="tvx-email" required placeholder="you@organization.com" style="width: 100%; box-sizing: border-box; padding: 10px 12px; background: #1e293b; border: 1px solid #334155; border-radius: 8px; color: #fff; font-size: 14px;" />
+          </div>
+        </div>
+
+        <div>
+          <label style="display: block; font-size: 13px; color: #cbd5e1; margin-bottom: 6px;">Your Review *</label>
+          <textarea id="tvx-message" rows="3" required placeholder="Share your experience..." style="width: 100%; box-sizing: border-box; padding: 10px 12px; background: #1e293b; border: 1px solid #334155; border-radius: 8px; color: #fff; font-size: 14px;"></textarea>
+        </div>
+
+        <button type="submit" id="tvx-submit-btn" style="padding: 12px 20px; background: #10b981; color: #064e3b; font-weight: 700; font-size: 15px; border: none; border-radius: 8px; cursor: pointer;">
+          Submit Review for Verification →
+        </button>
+      </form>
+
+      <div id="tvx-confirmation" style="display: none; padding: 20px; background: #1e293b; border-radius: 12px; border-left: 4px solid #00b67a;">
+        <h4 style="margin: 0 0 8px; font-size: 18px; color: #34d399;">✔ Thank you! Your review has been sent for moderation.</h4>
+        <p style="margin: 0 0 16px; font-size: 14px; color: #cbd5e1;">You can also share your experience publicly on Trustpilot or Google below:</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <a href="https://trustpilot.com" target="_blank" rel="noopener noreferrer" style="padding: 10px 18px; background: #00b67a; color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; border-radius: 8px;">★ Post on Trustpilot</a>
+          <a href="https://g.page" target="_blank" rel="noopener noreferrer" style="padding: 10px 18px; background: #2563eb; color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; border-radius: 8px;">G Post on Google</a>
