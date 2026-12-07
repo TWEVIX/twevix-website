@@ -137,3 +137,41 @@
         <div style="display: flex; flex-wrap: wrap; gap: 12px;">
           <a href="https://trustpilot.com/evaluate/twevix.com" target="_blank" rel="noopener noreferrer" style="padding: 10px 18px; background: #00b67a; color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; border-radius: 8px;">★ Post on Trustpilot</a>
           <a href="https://g.page/r/CZUyDtwLkg6JEBM/review" target="_blank" rel="noopener noreferrer" style="padding: 10px 18px; background: #2563eb; color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; border-radius: 8px;">G Post on Google</a>
+    </div>
+  </div>
+</section>
+
+<script>
+document.getElementById('tvx-feedback-form').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('tvx-submit-btn');
+  btn.textContent = 'Sending to Moderation Queue...';
+  btn.disabled = true;
+
+  const payload = {
+    _subject: 'New TWEVIX / TechYatch Review Submission (Pending Approval)',
+    reviewer_name: document.getElementById('tvx-name').value,
+    product: document.getElementById('tvx-product').value,
+    rating: document.getElementById('tvx-rating').value,
+    email: document.getElementById('tvx-email').value,
+    review_text: document.getElementById('tvx-message').value,
+    source_page: window.location.href,
+    submitted_at: new Date().toISOString()
+  };
+
+  try {
+    await fetch('https://formsubmit.co', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+  } catch (err) {
+    console.warn('Submission fallback triggered:', err);
+  }
+
+  document.getElementById('tvx-feedback-form').style.display = 'none';
+  document.getElementById('tvx-confirmation').style.display = 'block';
+});
+</script>
+</body>
+</html>
