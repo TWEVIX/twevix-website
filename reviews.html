@@ -159,18 +159,18 @@ document.getElementById('tvx-feedback-form').addEventListener('submit', async fu
     submitted_at: new Date().toISOString()
   };
 
-  try {
-    const endpoint = 'https://formsubmit.co' + '/ajax/twevix@gmail.com';
-
-    await fetch(endpoint, {
-
+   try {
+    const googleScriptUrl = 'https://script.google.com/macros/s/AKfycbzUfaPxgsbAg602KbyYQy8Y5n3t04UI9ua-H2BiVBQIn7idLV0PlaBkCIzg2S3e0-x-/exec';
+    await fetch(googleScriptUrl, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify(payload)
     });
   } catch (err) {
-    console.warn('Submission fallback triggered:', err);
+    console.warn('Google Sheet logging fallback:', err);
   }
+
 
   document.getElementById('tvx-feedback-form').style.display = 'none';
   document.getElementById('tvx-confirmation').style.display = 'block';
