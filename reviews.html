@@ -241,6 +241,56 @@ document.getElementById('tvx-feedback-form').addEventListener('submit', async fu
   document.getElementById('tvx-feedback-form').style.display = 'none';
   document.getElementById('tvx-confirmation').style.display = 'block';
 });
+});
+
+(async function loadApprovedTestimonials() {
+  const grid = document.getElementById('approved-reviews-grid');
+  if (!grid) return;
+
+  // Copy your exact full URL from line 230 right here:
+  const googleScriptUrl = 'PASTE_EXACT_LINE_230_URL_HERE';
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function renderStars(ratingText) {
+    const match = String(ratingText).match(/^(\d)/);
+    const count = match ? Math.min(5, Math.max(1, parseInt(match[1], 10))) : 5;
+    return '★'.repeat(count) + '☆'.repeat(5 - count);
+  }
+
+  try {
+    const res = await fetch(googleScriptUrl);
+    const data = await res.json();
+
+    if (data.status === 'success' && Array.isArray(data.reviews) && data.reviews.length > 0) {
+      const liveCardsHtml = data.reviews.map(item => `
+        <article class="tvx-card">
+          <div>
+            <div class="stars">${renderStars(item.rating)}</div>
+            <span class="tag">${escapeHtml(item.product)}</span>
+            <p style="margin: 12px 0 0; font-size: 14px; color: #e2e8f0;">"${escapeHtml(item.review)}"</p>
+          </div>
+          <div class="author">
+            <strong>${escapeHtml(item.name)}</strong>
+            <span>Verified Submission • TWEVIX™ / TechYatch Lab™</span>
+          </div>
+        </article>
+      `).join('');
+
+      grid.insertAdjacentHTML('afterbegin', liveCardsHtml);
+    }
+  } catch (err) {
+    console.warn('Could not fetch live approved reviews:', err);
+  }
+})();
+</script>
+
 </script>
 </body>
 </html>
