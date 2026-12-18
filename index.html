@@ -699,10 +699,29 @@ html, body {
        <a href="/reviews" target="_blank" rel="noopener noreferrer">Reviews</a>
 
  
-        <a href="https://twevix-pulse-verify.streamlit.app/" target="_blank" class="nav-cta">Verify Credentials →</a>
-      </nav>
+          <a href="https://streamlit.app" target="_blank" class="nav-cta">Verify Credentials →</a>
+    </nav>
+    <button type="button" class="mobile-menu-btn" id="openMobileMenu" onclick="document.getElementById('mobileDrawer').classList.add('open')" aria-label="Open navigation menu">&#9776;</button>
+  </div>
+</header>
+
+<!-- MOBILE NAVIGATION DRAWER -->
+<div class="mobile-drawer" id="mobileDrawer" onclick="if(event.target===this)this.classList.remove('open')" aria-hidden="true">
+  <div class="mobile-drawer-panel">
+    <div class="mobile-drawer-header">
+      <span>TWEVIX™</span>
+      <button type="button" class="mobile-drawer-close" id="closeMobileMenu" onclick="document.getElementById('mobileDrawer').classList.remove('open')" aria-label="Close navigation menu">&times;</button>
     </div>
-  </header>
+    <nav class="mobile-drawer-links">
+      <a href="#platforms" onclick="document.getElementById('mobileDrawer').classList.remove('open')">Platforms</a>
+      <a href="#architecture" onclick="document.getElementById('mobileDrawer').classList.remove('open')">System Architecture</a>
+      <a href="#research" onclick="document.getElementById('mobileDrawer').classList.remove('open')">Research &amp; DOIs</a>
+      <a href="/reviews" target="_blank" rel="noopener noreferrer" onclick="document.getElementById('mobileDrawer').classList.remove('open')">Reviews</a>
+      <a href="https://streamlit.app" target="_blank" rel="noopener" onclick="document.getElementById('mobileDrawer').classList.remove('open')">Verify Credentials →</a>
+    </nav>
+  </div>
+</div>
+
 
   <section class="hero">
     <div class="container hero-grid">
